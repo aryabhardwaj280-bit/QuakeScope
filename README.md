@@ -4,18 +4,22 @@ QuakeScope is a dark, map-first earthquake intelligence dashboard powered by liv
 
 ## Visual preview
 
-The dashboard uses an enhanced world map for detailed zooming while retaining the original QuakeScope map as an alternate view.
+These screenshots show the actual QuakeScope website interface and its main monitoring views.
 
 <p align="center">
-  <img src="public/assets/earth-map-texture-hd.png" alt="QuakeScope detailed world map texture" width="900" />
+  <img src="public/readme/quakescope-overview.png" alt="QuakeScope Overview website screen" width="900" />
 </p>
 
 <p align="center">
-  <img src="public/assets/world-map-texture.png" alt="QuakeScope original world map texture" width="900" />
+  <img src="public/readme/quakescope-monitor.png" alt="QuakeScope Live Monitor website screen" width="900" />
 </p>
 
 <p align="center">
-  <img src="public/assets/icon.png" alt="QuakeScope icon" width="96" />
+  <img src="public/readme/quakescope-analytics.png" alt="QuakeScope Analytics website screen" width="900" />
+</p>
+
+<p align="center">
+  <img src="public/readme/quakescope-india.png" alt="QuakeScope India Monitor website screen" width="900" />
 </p>
 
 ## Features
