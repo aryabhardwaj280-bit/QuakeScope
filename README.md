@@ -2,6 +2,11 @@
 
 QuakeScope is a dark, map-first earthquake intelligence dashboard powered by live data from the official United States Geological Survey (USGS) GeoJSON feed.
 
+## Links
+
+- **Live website:** [quake-scope-vert.vercel.app](https://quake-scope-vert.vercel.app)
+- **Source repository:** [aryabhardwaj280-bit/QuakeScope](https://github.com/aryabhardwaj280-bit/QuakeScope)
+
 ## Visual preview
 
 These screenshots show the actual QuakeScope website interface and its main monitoring views.
