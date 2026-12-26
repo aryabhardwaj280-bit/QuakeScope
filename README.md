@@ -2,6 +2,22 @@
 
 QuakeScope is a dark, map-first earthquake intelligence dashboard powered by live data from the official United States Geological Survey (USGS) GeoJSON feed.
 
+## Visual preview
+
+The dashboard uses an enhanced world map for detailed zooming while retaining the original QuakeScope map as an alternate view.
+
+<p align="center">
+  <img src="public/assets/earth-map-texture-hd.png" alt="QuakeScope detailed world map texture" width="900" />
+</p>
+
+<p align="center">
+  <img src="public/assets/world-map-texture.png" alt="QuakeScope original world map texture" width="900" />
+</p>
+
+<p align="center">
+  <img src="public/assets/icon.png" alt="QuakeScope icon" width="96" />
+</p>
+
 ## Features
 
 - Live earthquake records from the USGS `all_day.geojson` feed.
